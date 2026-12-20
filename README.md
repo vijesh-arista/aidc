@@ -1,4 +1,4 @@
-vijesh@vijesh5XQFWWm AIDC % python3 aidc_builder.py
+python3 aidc_builder.py
 ====================================================================
    AI GPU CLUSTER CLOS FABRIC & RACK SIZING CALCULATOR
 ====================================================================
